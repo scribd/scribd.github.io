@@ -51,7 +51,7 @@ footprint.
 
 There is a bit of an impedance mismatch between Kafka streams and data warehouse
 file structure. [Parquet is a columnar
-format](https://parquet.apache.org/documentation/latest/), and each Parquet
+format](https://parquet.apache.org/docs/), and each Parquet
 file (in fact each row group within a file) in a Delta Lake table should
 include a lot of rows to enable queries to leverage all the neat optimization
 features of parquet and run as fast as possible. Messages consumed from a Kafka
